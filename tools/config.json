@@ -1,0 +1,33 @@
+{
+ "n": 4993,
+ "name": "Functional Home Office Guide",
+ "function": "Interactive functional home office guide with educational guidance, myths and truths and FAQs",
+ "palette": "#e76f51",
+ "layout": "blueprint",
+ "port": 49930,
+ "defaults": [
+  28.0,
+  7.0,
+  1.0,
+  9.0
+ ],
+ "result": [
+  21.0,
+  2.33,
+  16.0,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (desk setups)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"28\" y=\"26\" width=\"64\" height=\"42\" rx=\"6\" fill=\"none\" stroke=\"#e76f51\" stroke-width=\"6\"/><path d=\"M60 68 v14 M40 96 h40 M60 82 v14 M22 106 h76\" stroke=\"#e76f51\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
