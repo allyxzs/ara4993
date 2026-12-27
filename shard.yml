@@ -1,0 +1,10 @@
+name: ara4993
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Functional Home Office Guide — Interactive functional home office guide with educational guidance, myths and truths and FAQs (ARA 4993, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4993:
+    main: src/main.cr
